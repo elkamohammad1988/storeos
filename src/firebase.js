@@ -4,13 +4,13 @@ import { getFirestore } from "firebase/firestore";
 import { getAnalytics } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey:            import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain:        import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId:         import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket:     import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId:             import.meta.env.VITE_FIREBASE_APP_ID,
-  measurementId:     import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
+  apiKey: "AIzaSyB6ZpVYBtiof7wH2KhoAm_YTnnwupnDQF8",
+  authDomain: "digital-card-fd83b.firebaseapp.com",
+  projectId: "digital-card-fd83b",
+  storageBucket: "digital-card-fd83b.firebasestorage.app",
+  messagingSenderId: "120311445007",
+  appId: "1:120311445007:web:4f47fa2568410636cf157a",
+  measurementId: "G-CL4M2P124P",
 };
 
 const app = initializeApp(firebaseConfig);
